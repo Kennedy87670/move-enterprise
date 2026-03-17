@@ -1,0 +1,19 @@
+{
+  "name": "transitpay-open-source-incubator",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for TransitPay open-source package candidates.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test:route-utils",
+    "test:route-utils": "node --test packages/transit-route-utils/test/index.test.js",
+    "lint:route-utils": "node --check packages/transit-route-utils/src/index.js",
+    "check": "npm run lint:route-utils && npm run test:route-utils",
+    "dev:vite": "npm --workspace @transitpay/route-utils-vite-demo run dev",
+    "dev:expo": "npm --workspace @transitpay/fare-card-expo-demo run start"
+  }
+}

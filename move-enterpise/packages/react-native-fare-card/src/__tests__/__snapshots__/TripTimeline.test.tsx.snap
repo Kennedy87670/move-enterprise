@@ -1,0 +1,207 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TripTimeline renders trip progress snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#F7F3EA",
+      "borderColor": "#D8D1C3",
+      "borderRadius": 18,
+      "borderWidth": 1,
+      "padding": 16,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "color": "#11211F",
+        "fontSize": 16,
+        "fontWeight": "800",
+        "marginBottom": 10,
+      }
+    }
+  >
+    Trip progress
+  </Text>
+  <View
+    style={
+      {
+        "gap": 10,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 10,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 999,
+              "height": 12,
+              "width": 12,
+            },
+            {
+              "backgroundColor": "#217A55",
+            },
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "borderBottomColor": "#E6DED0",
+            "borderBottomWidth": 1,
+            "flex": 1,
+            "paddingBottom": 10,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#11211F",
+              "fontSize": 15,
+              "fontWeight": "700",
+            }
+          }
+        >
+          Mile 2
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#6B736E",
+              "fontSize": 13,
+              "marginTop": 2,
+            }
+          }
+        >
+          08:00
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 10,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 999,
+              "height": 12,
+              "width": 12,
+            },
+            {
+              "backgroundColor": "#D96C06",
+            },
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "borderBottomColor": "#E6DED0",
+            "borderBottomWidth": 1,
+            "flex": 1,
+            "paddingBottom": 10,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#11211F",
+              "fontSize": 15,
+              "fontWeight": "700",
+            }
+          }
+        >
+          Orile
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#6B736E",
+              "fontSize": 13,
+              "marginTop": 2,
+            }
+          }
+        >
+          08:09
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 10,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 999,
+              "height": 12,
+              "width": 12,
+            },
+            {
+              "backgroundColor": "#D8D1C3",
+            },
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "borderBottomColor": "#E6DED0",
+            "borderBottomWidth": 1,
+            "flex": 1,
+            "paddingBottom": 10,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#11211F",
+              "fontSize": 15,
+              "fontWeight": "700",
+            }
+          }
+        >
+          Marina
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#6B736E",
+              "fontSize": 13,
+              "marginTop": 2,
+            }
+          }
+        >
+          08:24
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

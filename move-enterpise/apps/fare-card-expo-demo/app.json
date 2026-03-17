@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Fare Card Expo Demo",
+    "slug": "fare-card-expo-demo",
+    "scheme": "farecarddemo",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

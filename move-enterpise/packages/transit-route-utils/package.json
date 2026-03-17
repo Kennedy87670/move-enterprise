@@ -1,0 +1,30 @@
+{
+  "name": "@transitpay/transit-route-utils",
+  "version": "0.1.0",
+  "description": "Transit route normalization and path-finding utilities.",
+  "type": "module",
+  "main": "./src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "examples"
+  ],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/transitpay/open-source-incubator.git",
+    "directory": "packages/transit-route-utils"
+  },
+  "keywords": [
+    "transit",
+    "routing",
+    "maps",
+    "transport"
+  ],
+  "license": "MIT"
+}

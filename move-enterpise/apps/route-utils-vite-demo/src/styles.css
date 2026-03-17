@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  color: #152221;
+  background:
+    radial-gradient(circle at top left, rgba(228, 138, 45, 0.28), transparent 24%),
+    linear-gradient(180deg, #f7f1e3 0%, #efe7d7 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+.hero {
+  margin-bottom: 28px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  color: #8f4b10;
+}
+
+.lede {
+  max-width: 50rem;
+  line-height: 1.6;
+}
+
+.panel {
+  background: rgba(255, 252, 245, 0.82);
+  border: 1px solid #dbcdb2;
+  border-radius: 24px;
+  padding: 24px;
+  margin-top: 18px;
+  backdrop-filter: blur(8px);
+}
+
+.plannerGrid,
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.field span {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #80551c;
+}
+
+.field select {
+  border: 1px solid #cdbd9f;
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: #fffaf2;
+  color: #152221;
+  font: inherit;
+}
